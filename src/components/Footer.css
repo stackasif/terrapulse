@@ -1,0 +1,114 @@
+.footer {
+  background-color: var(--bg-white);
+  color: var(--text-body);
+  padding: 64px 0 48px;
+  border-top: 1px solid var(--border-card);
+}
+
+.footer__top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid var(--border-card);
+}
+
+.footer__powered {
+  display: block;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 4px;
+}
+
+.footer__org-name {
+  font-size: 1.9rem;
+  font-weight: 600;
+  color: var(--text-heading);
+}
+
+.footer__badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.footer__badge {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text-heading);
+  border: 1px solid var(--border-card);
+  padding: 6px 12px;
+}
+
+.footer__middle {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 28px 0;
+  border-bottom: 1px solid var(--border-card);
+}
+
+.footer__nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.footer__nav-link {
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: var(--text-heading);
+  transition: color 0.15s linear;
+}
+
+.footer__nav-link:hover {
+  color: var(--color-primary);
+}
+
+.footer__socials {
+  display: flex;
+  gap: 12px;
+}
+
+.footer__social-link {
+  width: 38px;
+  height: 38px;
+  border: 1px solid var(--border-card);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-heading);
+  transition: background-color 0.15s linear, color 0.15s linear, border-color 0.15s linear;
+}
+
+.footer__social-link:hover {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--text-white);
+}
+
+.footer__legal-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 22px 0 14px;
+  font-size: 1.35rem;
+}
+
+.footer__legal-row a:hover {
+  color: var(--text-heading);
+  text-decoration: underline;
+}
+
+.footer__bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 1.3rem;
+  line-height: 1.6;
+}

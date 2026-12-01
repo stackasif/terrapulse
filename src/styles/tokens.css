@@ -1,0 +1,57 @@
+:root {
+  /* Brand & Accent Colors */
+  --color-primary: #641C59;
+  --color-primary-dark: #58194E;
+  --color-secondary: #BB1E72;
+  --color-lavender: #9384A0;
+  --color-violet: #221033;
+  --color-coral: #F8B9B6;
+  --color-amber: #FBAD1A;
+
+  /* Background Colors */
+  --bg-white: #FFFFFF;
+  --bg-dark: #1A1C1C;
+  --bg-black: #000000;
+  --bg-light: #FAFAFA;
+  --bg-warm: #F2F0EB;
+
+  /* Text Colors */
+  --text-body: #6B7378;
+  --text-heading: #1A1C1C;
+  --text-white: #FFFFFF;
+  --text-white-85: rgba(255, 255, 255, 0.85);
+  --text-white-80: rgba(255, 255, 255, 0.8);
+
+  /* Border & Divider Colors */
+  --border-card: #EAEAEA;
+  --border-highlight: #EAE8E2;
+  --border-warm: #F2F0EB;
+  --border-pill: rgba(0, 0, 0, 0.1);
+  --border-pill-hover: rgba(0, 0, 0, 0.8);
+  --border-white-15: rgba(255, 255, 255, 0.15);
+
+  /* Typography */
+  --font-heading: 'Poppins', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-body: 'Poppins', 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+
+  /* Layout & Spacing */
+  --container-max: 1380px;
+  --container-thin: 900px;
+  --screen-padding: 50px;
+  --header-height: 100px;
+  --radius-sharp: 0px;
+  --radius-pill: 1000px;
+  --radius-circle: 100%;
+
+  /* Motion */
+  --ease-header: cubic-bezier(0.645, 0.045, 0.355, 1);
+  --ease-zoom: cubic-bezier(0.5, 1, 0.89, 1);
+  --ease-reveal: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (max-width: 767px) {
+  :root {
+    --screen-padding: 20px;
+    --header-height: 76px;
+  }
+}

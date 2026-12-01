@@ -1,0 +1,246 @@
+.hero {
+  position: relative;
+  min-height: 100vh;
+  padding-top: calc(var(--header-height) + 48px);
+  padding-bottom: 64px;
+  background-color: var(--bg-black);
+  color: var(--text-white);
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+}
+
+.hero__video-wrapper {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.hero__video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.72;
+}
+
+.hero__gradient {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    0deg,
+    #000000 0%,
+    rgba(0, 0, 0, 0.58) 45%,
+    rgba(26, 28, 28, 0.45) 100%
+  );
+}
+
+.hero__content {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1.35fr 0.65fr;
+  gap: 48px;
+  align-items: flex-end;
+}
+
+.hero__eyebrow {
+  margin-bottom: 18px;
+}
+
+.hero__badge {
+  display: inline-block;
+  background-color: var(--color-primary);
+  color: var(--text-white);
+  font-size: 1.3rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 6px 12px;
+}
+
+.hero__heading {
+  font-size: 7rem;
+  font-weight: 300;
+  line-height: 1.02;
+  color: var(--text-white);
+  margin-bottom: 22px;
+}
+
+.hero__subtext {
+  font-size: 1.8rem;
+  line-height: 1.55;
+  color: var(--text-white-80);
+  max-width: 600px;
+  margin-bottom: 32px;
+}
+
+.hero__meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 32px;
+  padding: 22px 0;
+  border-top: 1px solid var(--border-white-15);
+  border-bottom: 1px solid var(--border-white-15);
+  margin-bottom: 32px;
+}
+
+.hero__date-block {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.hero__date-days {
+  font-size: 4.2rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--text-white);
+}
+
+.hero__date-month-year {
+  display: flex;
+  flex-direction: column;
+  font-size: 1.5rem;
+  line-height: 1.2;
+  color: var(--text-white-80);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.hero__venue-block {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.hero__venue-block strong {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: var(--text-white);
+}
+
+.hero__venue-block span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 1.4rem;
+  color: var(--text-white-80);
+}
+
+.hero__cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.hero__countdown-box {
+  background-color: rgba(26, 28, 28, 0.85);
+  border: 1px solid var(--border-white-15);
+  border-top: 3px solid var(--color-primary);
+  padding: 24px;
+  backdrop-filter: blur(8px);
+}
+
+.hero__countdown-title {
+  display: block;
+  font-size: 1.3rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-white-80);
+  margin-bottom: 16px;
+}
+
+.hero__countdown-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.hero__countdown-unit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 12px 6px;
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.hero__countdown-num {
+  font-size: 2.8rem;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--text-white);
+}
+
+.hero__countdown-label {
+  font-size: 1.2rem;
+  color: var(--text-white-80);
+  margin-top: 4px;
+}
+
+/* Video Modal */
+.video-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.video-modal__backdrop {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.88);
+}
+
+.video-modal__content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 960px;
+  background-color: #000000;
+}
+
+.video-modal__close {
+  position: absolute;
+  top: -42px;
+  right: 0;
+  background: transparent;
+  border: none;
+  color: var(--text-white);
+  cursor: pointer;
+}
+
+.video-modal__player {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+}
+
+@media (max-width: 1380px) {
+  .hero__heading {
+    font-size: 6rem;
+  }
+}
+
+@media (max-width: 1024px) {
+  .hero__content {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 767px) {
+  .hero__heading {
+    font-size: 3.6rem;
+  }
+
+  .hero__date-days {
+    font-size: 3.2rem;
+  }
+
+  .hero__countdown-num {
+    font-size: 2.2rem;
+  }
+}
